@@ -1,0 +1,417 @@
+:root {
+    --navy: #12234b;
+    --navy-light: #1e376b;
+    --blue: #3c5ce7;
+    --text: #19243d;
+    --muted: #687796;
+    --light: #f3f5fc;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+}
+
+.navbar {
+    padding: 15px 0;
+}
+
+.brand-logo {
+    max-width: 150px;
+    height: auto;
+}
+
+.nav-link {
+    font-weight: 600;
+    font-size: 14px;
+    margin: 0 10px;
+}
+
+.btn {
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.btn-primary {
+    background: var(--blue);
+    border-color: var(--blue);
+}
+
+.btn-primary:hover {
+    background: #2948cc;
+    border-color: #2948cc;
+}
+
+.hero {
+    background: var(--navy);
+    color: white;
+    padding: 65px 0 55px;
+}
+
+.section-badge {
+    display: inline-block;
+    background: #294579;
+    color: #dce6ff;
+    border-radius: 30px;
+    padding: 7px 12px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.hero-title {
+    font-size: clamp(52px, 6vw, 88px);
+    line-height: 0.98;
+    font-weight: 800;
+    letter-spacing: -3px;
+    margin: 22px 0;
+}
+
+.hero-description {
+    color: #c4cfe5;
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 620px;
+}
+
+.maths-graph-placeholder {
+    background: #19366c;
+    border-radius: 20px;
+    padding: 25px;
+}
+
+.graph-coming-soon {
+    min-height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #b9c9ef;
+    border-bottom: 1px solid #35558c;
+    margin: 15px 0;
+    text-align: center;
+}
+
+.hero-stats {
+    background: var(--navy-light);
+    border-radius: 12px;
+    padding: 22px;
+}
+
+.hero-stats h3 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+
+.hero-stats p {
+    color: #b9c7e4;
+    font-size: 12px;
+    margin: 0;
+}
+
+.section-padding {
+    padding: 75px 0;
+}
+
+.section-label {
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.section-title {
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    margin-top: 10px;
+}
+
+.section-description {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.subject-card {
+    background: var(--light);
+    border: 1px solid #e0e6f3;
+    border-radius: 14px;
+    padding: 28px;
+    height: 100%;
+}
+
+.subject-tag {
+    display: inline-block;
+    background: #e5eaff;
+    color: var(--blue);
+    border-radius: 20px;
+    padding: 7px 12px;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.subject-card h3 {
+    font-size: 30px;
+    font-weight: 800;
+    margin: 16px 0;
+}
+
+.subject-card strong {
+    font-size: 13px;
+}
+
+.subject-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+.classes-section {
+    background: var(--light);
+}
+
+.timetable-wrapper {
+    border: 1px solid #dce3f1;
+    border-radius: 14px;
+    overflow: hidden;
+    margin-top: 25px;
+}
+
+.timetable-table {
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+.timetable-table thead th {
+    background: #e7edff;
+    color: var(--blue);
+    padding: 17px;
+}
+
+.timetable-table tbody td {
+    padding: 16px;
+    color: var(--muted);
+}
+
+.timetable-table tbody td:first-child {
+    color: var(--text);
+    font-weight: 700;
+}
+
+.timetable-note {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+.action-card {
+    border-radius: 14px;
+    padding: 32px;
+    height: 100%;
+    min-height: 260px;
+}
+
+.action-card h2 {
+    font-weight: 800;
+    font-size: 34px;
+    margin-top: 15px;
+}
+
+.action-card p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.registration-card {
+    background: var(--navy);
+    color: white;
+}
+
+.registration-card p {
+    color: #c3cee5;
+}
+
+.booking-card {
+    background: #e8edff;
+}
+
+.booking-card p {
+    color: var(--muted);
+}
+
+.footer {
+    background: #101f42;
+    color: white;
+    padding: 45px 0 25px;
+}
+
+.footer h4 {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.footer small {
+    color: #aebddd;
+    font-size: 11px;
+}
+
+.footer p {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.footer hr {
+    border-color: #3b4d72;
+    margin: 30px 0;
+}
+
+@media (max-width: 991px) {
+    .navbar-collapse {
+        padding-top: 20px;
+    }
+
+    .hero {
+        padding: 55px 0;
+    }
+
+    .hero-title {
+        font-size: 58px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 48px;
+        letter-spacing: -2px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .section-padding {
+        padding: 50px 0;
+    }
+
+    .subject-card,
+    .action-card {
+        padding: 22px;
+    }
+
+    .hero-stats {
+        text-align: center;
+    }
+
+    .hero-stats .col-md-4 {
+        padding: 10px 0;
+    }
+
+    .timetable-table {
+        font-size: 12px;
+    }
+
+    .timetable-table th,
+    .timetable-table td {
+        white-space: nowrap;
+    }
+}
+/* =========================================
+   FACILIMATH MATHEMATICAL GRAPH
+========================================= */
+
+.maths-studio-card {
+    width: 100%;
+    max-width: 480px;
+    margin-inline: auto;
+    background: #19366c;
+    border-radius: 20px;
+    padding: 24px;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+.maths-studio-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.maths-figure-label {
+    color: #b8c9ed;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.maths-studio-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 400 / 220;
+    border-radius: 4px;
+}
+
+.maths-studio-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.maths-studio-footer strong {
+    font-size: clamp(18px, 2vw, 23px);
+    font-weight: 800;
+}
+
+.maths-studio-footer small {
+    color: #b8c9ed;
+    font-size: 9px;
+    font-weight: 700;
+    text-align: right;
+}
+
+/* Tablet screens */
+@media (max-width: 991px) {
+    .maths-studio-card {
+        max-width: 600px;
+    }
+}
+
+/* Mobile screens */
+@media (max-width: 576px) {
+    .maths-studio-card {
+        padding: 16px;
+        border-radius: 15px;
+    }
+
+    .maths-studio-header {
+        margin-bottom: 12px;
+    }
+
+    .maths-studio-footer {
+        margin-top: 14px;
+    }
+
+    .maths-studio-footer strong {
+        font-size: 17px;
+    }
+
+    .maths-studio-footer small {
+        font-size: 8px;
+    }
+}

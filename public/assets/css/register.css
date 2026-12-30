@@ -1,0 +1,385 @@
+/* =========================================
+   FACILIMATH REGISTRATION
+========================================= */
+
+.registration-card {
+    max-width: 595px;
+}
+
+.registration-progress {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin: 22px 0 16px;
+}
+
+.progress-step {
+    background: #f2f4fb;
+    color: #647392;
+    border-radius: 8px;
+    padding: 11px 10px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.progress-step.active {
+    background: #e7ecff;
+    color: #3b5be8;
+}
+
+.account-type-selector {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.account-type-option {
+    position: relative;
+    cursor: pointer;
+    margin: 0;
+}
+
+.account-type-option input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.account-type-option span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 10px;
+    border: 1px solid #dce4f2;
+    border-radius: 10px;
+    background: white;
+    color: #19243d;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: center;
+    transition: 0.2s ease;
+}
+
+.account-type-option input:checked + span {
+    background: #e8edff;
+    border-color: #a6b7ff;
+    color: #3b5be8;
+}
+
+.account-type-option input:focus-visible + span {
+    outline: 3px solid #8ca5ff;
+    outline-offset: 2px;
+}
+
+.registration-card .form-label {
+    margin-bottom: 7px;
+}
+
+.registration-card .form-control {
+    width: 100%;
+}
+
+@media (max-width: 576px) {
+    .registration-progress {
+        gap: 5px;
+    }
+
+    .progress-step {
+        padding: 9px 6px;
+        font-size: 11px;
+    }
+
+    .account-type-selector {
+        grid-template-columns: 1fr;
+    }
+
+    .registration-card h2 {
+        font-size: 31px;
+    }
+}
+/* =========================================
+   REGISTRATION STEP 2
+========================================= */
+
+.learner-details-card {
+    padding: 18px 0;
+    border-bottom: 1px solid #e2e8f4;
+}
+
+.learner-details-card:first-child {
+    padding-top: 0;
+}
+
+.learner-details-card:last-child {
+    border-bottom: none;
+}
+
+.learner-details-card strong {
+    color: #19243d;
+    font-size: 14px;
+}
+
+.learner-details-card .form-select {
+    min-height: 52px;
+    border: 1px solid #dce4f2;
+    border-radius: 10px;
+    color: #19243d;
+    padding: 12px 15px;
+}
+
+.learner-details-card .form-select:focus {
+    border-color: #3b5be8;
+    box-shadow: 0 0 0 3px rgba(59, 91, 232, 0.12);
+}
+
+.learner-details-card input[readonly] {
+    background: #f6f8fd;
+}
+
+.class-schedule-note {
+    background: #e8edff;
+    color: #1d315b;
+    border-radius: 10px;
+    padding: 15px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+@media (max-width: 576px) {
+    .learner-details-card {
+        padding: 20px 0;
+    }
+
+    .class-schedule-note {
+        font-size: 12px;
+        padding: 12px;
+    }
+}
+/* =========================================
+   REGISTRATION STEP 3 - PAYMENT
+========================================= */
+
+.payment-summary {
+    background: #e8edff;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 22px 0;
+}
+
+.payment-summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 7px 0;
+    font-size: 14px;
+    color: #1d315b;
+}
+
+.payment-summary-row strong {
+    white-space: nowrap;
+}
+
+.payment-summary hr {
+    border-color: #cbd6f5;
+    margin: 12px 0;
+}
+
+.payment-total {
+    font-weight: 800;
+}
+
+.payment-total strong {
+    color: #3b5be8;
+    font-size: 25px;
+}
+
+.payment-learners {
+    margin-bottom: 22px;
+}
+
+.payment-learners h3 {
+    font-size: 15px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.payment-learner-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 10px 0;
+    border-bottom: 1px solid #e5eaf5;
+    color: #647392;
+    font-size: 13px;
+}
+
+.payment-learner-row span:first-child {
+    color: #19243d;
+    font-weight: 700;
+}
+
+.payment-help-text {
+    display: block;
+    margin-top: 7px;
+    color: #647392;
+    font-size: 12px;
+}
+
+.payment-upload-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #f4f6fd;
+    border: 1px solid #dce4f2;
+    border-radius: 10px;
+    padding: 18px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.payment-upload-box:hover {
+    border-color: #3b5be8;
+    background: #edf1ff;
+}
+
+.payment-upload-icon {
+    color: #3b5be8;
+    font-size: 25px;
+}
+
+.payment-upload-box strong {
+    display: block;
+    color: #3b5be8;
+    font-size: 14px;
+}
+
+.payment-upload-box small {
+    display: block;
+    color: #647392;
+    margin-top: 4px;
+    font-size: 12px;
+}
+
+.payment-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    background: #e8edff;
+    color: #1d315b;
+    border-radius: 10px;
+    padding: 17px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.payment-lock {
+    color: #3b5be8;
+    font-size: 22px;
+}
+
+.auth-submit-btn:disabled {
+    background: #9baae9;
+    border-color: #9baae9;
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+@media (max-width: 576px) {
+    .payment-summary {
+        padding: 15px;
+    }
+
+    .payment-summary-row {
+        font-size: 12px;
+    }
+
+    .payment-total strong {
+        font-size: 21px;
+    }
+
+    .payment-learner-row {
+        flex-wrap: wrap;
+    }
+
+    .payment-upload-box {
+        padding: 14px;
+    }
+}
+/* =========================================
+   PAYFAST PAYMENT SECTION
+========================================= */
+
+.payfast-payment-section {
+    margin-top: 22px;
+}
+
+.payfast-payment-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 18px;
+    background: #e8edff;
+    border-radius: 12px;
+    color: #1d315b;
+}
+
+.payfast-lock-icon {
+    font-size: 23px;
+    flex-shrink: 0;
+}
+
+.payfast-payment-notice strong {
+    display: block;
+    font-size: 15px;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.payfast-payment-notice p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.payfast-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 0;
+    border-bottom: 1px solid #e1e7f3;
+}
+
+.payfast-total span {
+    font-size: 14px;
+    font-weight: 700;
+    color: #19243d;
+}
+
+.payfast-total strong {
+    font-size: 26px;
+    font-weight: 800;
+    color: #3b5be8;
+}
+
+.payfast-help-text {
+    text-align: center;
+    color: #647392;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+@media (max-width: 576px) {
+    .payfast-payment-notice {
+        padding: 14px;
+    }
+
+    .payfast-total strong {
+        font-size: 22px;
+    }
+}

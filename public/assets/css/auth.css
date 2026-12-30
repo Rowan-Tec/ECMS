@@ -1,0 +1,448 @@
+:root {
+    --auth-navy: #12234b;
+    --auth-blue: #3b5be8;
+    --auth-light: #f4f6fd;
+    --auth-text: #19243d;
+    --auth-muted: #657493;
+    --auth-border: #dce4f2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    min-height: 100%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--auth-text);
+}
+
+.auth-layout {
+    display: grid;
+    grid-template-columns: 41.3% 58.7%;
+    min-height: 100vh;
+}
+
+/* LEFT PANEL */
+
+.auth-brand-panel {
+    background: var(--auth-navy);
+    color: #fff;
+    padding: 55px 60px 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.auth-brand-badge {
+    display: inline-block;
+    padding: 9px 15px;
+    border-radius: 30px;
+    background: #2a477e;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.auth-brand-title {
+    font-size: clamp(52px, 5vw, 82px);
+    line-height: 1;
+    font-weight: 800;
+    letter-spacing: -3px;
+    margin: 28px 0 20px;
+}
+
+.auth-brand-description {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #c7d3eb;
+    max-width: 520px;
+}
+
+.auth-brand-footer {
+    color: #b9c8e6;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* GEOMETRY PLACEHOLDER */
+
+.auth-illustration-placeholder {
+    background: #1e3b73;
+    border-radius: 18px;
+    padding: 25px;
+    margin-top: 85px;
+}
+
+.illustration-heading,
+.illustration-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.illustration-heading {
+    font-size: 12px;
+}
+
+.illustration-heading span,
+.illustration-footer small {
+    color: #b5c8ef;
+}
+
+.illustration-content {
+    height: 210px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #b5c8ef;
+    margin: 15px 0;
+    background: repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 29px,
+        #35558c 30px
+    );
+}
+
+.illustration-footer strong {
+    font-size: 20px;
+}
+
+/* RIGHT PANEL */
+
+.auth-form-panel {
+    background: var(--auth-light);
+    display: flex;
+    flex-direction: column;
+    padding: 40px 55px 30px;
+    min-width: 0;
+}
+
+.auth-header,
+.auth-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.auth-logo {
+    width: 185px;
+    max-width: 100%;
+    height: auto;
+}
+
+.back-link,
+.auth-footer a {
+    color: var(--auth-blue);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.auth-form-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 45px 0;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 595px;
+    background: white;
+    border: 1px solid var(--auth-border);
+    border-radius: 20px;
+    padding: 38px;
+}
+
+.auth-card-badge {
+    display: inline-block;
+    background: #e8edff;
+    color: var(--auth-blue);
+    padding: 9px 14px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.auth-card h2 {
+    font-size: clamp(32px, 3vw, 46px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    margin: 20px 0 12px;
+}
+
+.auth-card-description {
+    color: var(--auth-muted);
+    font-size: 16px;
+    margin-bottom: 22px;
+}
+
+.form-label {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.form-control {
+    height: 52px;
+    border: 1px solid var(--auth-border);
+    border-radius: 10px;
+    padding: 12px 15px;
+    font-size: 15px;
+}
+
+.form-control:focus {
+    border-color: var(--auth-blue);
+    box-shadow: 0 0 0 3px rgba(59, 91, 232, 0.12);
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper .form-control {
+    padding-right: 75px;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: var(--auth-muted);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 10px;
+}
+
+.auth-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin: 18px 0;
+}
+
+.remember-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--auth-muted);
+    font-size: 14px;
+}
+
+.forgot-link,
+.auth-register-text a {
+    color: var(--auth-blue);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.auth-submit-btn {
+    width: 100%;
+    background: var(--auth-blue);
+    color: white;
+    border-radius: 10px;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.auth-submit-btn:hover {
+    background: #2948cc;
+    color: white;
+}
+
+.auth-register-text {
+    text-align: center;
+    color: var(--auth-muted);
+    font-size: 14px;
+    margin: 22px 0 0;
+}
+
+.auth-footer {
+    color: var(--auth-muted);
+    font-size: 13px;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+    .auth-brand-panel {
+        padding: 40px 30px;
+    }
+
+    .auth-form-panel {
+        padding: 30px;
+    }
+
+    .auth-card {
+        padding: 30px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+    .auth-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-brand-panel {
+        padding: 30px 22px;
+    }
+
+    .auth-brand-title {
+        font-size: 43px;
+        letter-spacing: -2px;
+        margin: 20px 0 10px;
+    }
+
+    .auth-brand-description {
+        font-size: 14px;
+    }
+
+    .auth-illustration-placeholder,
+    .auth-brand-footer {
+        display: none;
+    }
+
+    .auth-form-panel {
+        padding: 25px 18px;
+    }
+
+    .auth-header {
+        gap: 10px;
+    }
+
+    .auth-logo {
+        width: 145px;
+    }
+
+    .back-link {
+        font-size: 12px;
+    }
+
+    .auth-form-container {
+        padding: 35px 0;
+    }
+
+    .auth-card {
+        padding: 25px 20px;
+        border-radius: 15px;
+    }
+
+    .auth-card h2 {
+        font-size: 34px;
+    }
+
+    .auth-options {
+        flex-wrap: wrap;
+    }
+
+    .auth-footer {
+        flex-wrap: wrap;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 360px) {
+    .auth-brand-title {
+        font-size: 37px;
+    }
+
+    .auth-card {
+        padding: 20px 15px;
+    }
+
+    .auth-logo {
+        width: 120px;
+    }
+}
+/* =========================================
+   FACILIMATH GEOMETRY ILLUSTRATION
+========================================= */
+
+.geometry-card {
+    width: 100%;
+    background: #1e3b73;
+    border-radius: 18px;
+    padding: 25px;
+    margin-top: 85px;
+    overflow: hidden;
+}
+
+.geometry-header,
+.geometry-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.geometry-header {
+    margin-bottom: 15px;
+}
+
+.geometry-header strong {
+    color: #e8efff;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.geometry-header span {
+    color: #b5c8ef;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.geometry-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 460 / 220;
+}
+
+.geometry-footer {
+    margin-top: 15px;
+}
+
+.geometry-footer strong {
+    color: #ffffff;
+    font-size: clamp(17px, 2vw, 22px);
+    font-weight: 800;
+}
+
+.geometry-footer small {
+    color: #b5c8ef;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Tablet */
+@media (max-width: 1100px) {
+    .geometry-card {
+        padding: 18px;
+        margin-top: 55px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .geometry-card {
+        display: none;
+    }
+}
